@@ -10,4 +10,4 @@ python ratecalc.py --goal 4000 --hours 100 --tax 15
 ```
 
 ### Need an Offline Invoice Generator (Save as PDF)?
-Check out **[Offline Freelancer Invoice Generator ($6)](https://gumroad.com)** — single HTML file, supports USD/KRW/EUR, 3.3% withholding & VAT, and clean A4 PDF export.
+Check out **[Offline Freelancer Invoice Generator ($6)](https://jjht7user.gumroad.com/l/qojgjs)** — single HTML file, supports USD/KRW/EUR, 3.3% withholding & VAT, and clean A4 PDF export.
